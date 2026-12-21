@@ -42,8 +42,7 @@ const nextConfig = {
 			beforeFiles: [
 				{
 					source: "/gtfs.zip",
-					destination:
-						"https://gtfsblobdata.blob.core.windows.net/live/gtfs.zip",
+					destination: "https://gtfsblobdata.blob.core.windows.net/live/gtfs.zip",
 				},
 			],
 		};
