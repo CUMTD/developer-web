@@ -43,7 +43,7 @@ const nextConfig = {
 				{
 					source: "/gtfs.zip",
 					destination:
-						"https://gtfsblobdata.blob.core.windows.net/processed-gtfs-files/28702f09-ece2-40b5-aca2-ab2d56d3e3cd.zip",
+						"https://gtfsblobdata.blob.core.windows.net/live/gtfs.zip",
 				},
 			],
 		};
